@@ -46,13 +46,11 @@ def footer(F,bg="paper",terms=None):
     c,muted,link,strong,so=FOOT_BG[bg]
     fs="font-family:'Instrument Sans',Helvetica,Arial,sans-serif;"
     r=band(c,f'<img src="{F}{so}" width="600" alt="See you at LB." style="display:block;width:100%;max-width:600px;height:auto;border:0;outline:none;text-decoration:none;">')
-    r+=text(c,f'LIVBETTER &middot; <a href="https://maps.google.com/?q=LIVBETTER+56+London+End+Beaconsfield+HP9+2JH" target="_blank" style="color:{muted};text-decoration:none;"><span style="white-space:nowrap;">56 London End</span> &middot; <span style="white-space:nowrap;">Beaconsfield HP9 2JH</span></a><br>'
-              f'<a href="https://www.joinlivbetter.com" target="_blank" style="color:{link};text-decoration:none;">joinlivbetter.com</a> &nbsp;&middot;&nbsp; <a href="https://www.instagram.com/livbetter.uk/" target="_blank" style="color:{link};text-decoration:none;">@livbetter.uk</a> &nbsp;&middot;&nbsp; <a href="https://www.instagram.com/thelivcafe/" target="_blank" style="color:{link};text-decoration:none;">@thelivcafe</a>',
-              f"padding:4px 30px 18px;{fs}font-size:11px;line-height:20px;letter-spacing:2px;text-transform:uppercase;color:{muted};")
-    if terms:
-        r+=text(c,terms,f"padding:6px 36px 18px;{fs}font-size:11px;line-height:17px;color:{muted};")
-    r+=text(c,f'No longer want these emails? <a href="{{{{email.unsubscribe_link}}}}" target="_blank" style="color:{strong};text-decoration:underline;">Unsubscribe</a>',
-            f"padding:0 30px 30px;{fs}font-size:12px;line-height:20px;color:{muted};")
+    addr=(f'<span style="display:block;padding:4px 0 18px;font-size:11px;line-height:20px;letter-spacing:2px;text-transform:uppercase;color:{muted};">LIVBETTER &middot; <a href="https://maps.google.com/?q=LIVBETTER+56+London+End+Beaconsfield+HP9+2JH" target="_blank" style="color:{muted};text-decoration:none;"><span style="white-space:nowrap;">56 London End</span> &middot; <span style="white-space:nowrap;">Beaconsfield HP9 2JH</span></a><br>'
+          f'<a href="https://www.joinlivbetter.com" target="_blank" style="color:{link};text-decoration:none;">joinlivbetter.com</a> &nbsp;&middot;&nbsp; <a href="https://www.instagram.com/livbetter.uk/" target="_blank" style="color:{link};text-decoration:none;">@livbetter.uk</a> &nbsp;&middot;&nbsp; <a href="https://www.instagram.com/thelivcafe/" target="_blank" style="color:{link};text-decoration:none;">@thelivcafe</a></span>')
+    t=(f'<span style="display:block;padding:6px 6px 18px;font-size:11px;line-height:17px;color:{muted};">{terms}</span>' if terms else '')
+    u=f'<span style="display:block;font-size:12px;line-height:20px;color:{muted};">No longer want these emails? <a href="{{{{email.unsubscribe_link}}}}" target="_blank" style="color:{strong};text-decoration:underline;">Unsubscribe</a></span>'
+    r+=text(c,addr+t+u,f"padding:0 30px 30px;{fs}")
     r+="".join(f'<tr><td bgcolor="{x}" height="{h}" style="background-color:{x};height:{h}px;font-size:0;line-height:0;">&nbsp;</td></tr>\n' for x,h in [(MOSS,3),(LIME,1),(MOSS,2),(LIME,1),(MOSS,2),(LIME,5)])
     r+=text(MOSS,"&copy; 2026 LIVBETTER Limited",f"padding:22px 30px;{fs}font-size:13px;line-height:20px;color:#F4F1E9;")
     return r
