@@ -20,8 +20,8 @@ r+=text(MOSS,"Hachmo et al., Aging, 2020 &middot; Zilberman-Itskovich et al., Sc
 r+=button(MOSS,"Give HBOT",HP,"0 20px 44px")
 r+=tear(U,"tear_mp.png",PAPER)
 AES="https://momence.com/appointments/43664?boardId=181696"
-r+=band(PAPER,img(U,"4_aesthetics.jpg","No. 03, regenerative aesthetics: ready for the new year, with our Regenerative Aesthetic Practitioner, Aneesa. Next clinic day: Monday 7 December, 10am to 2pm. Microneedling, exosomes, skin boosters and polynucleotides. A free skin consultation and plan, and 20% off any treatment until 31 December. Spaces each Monday are limited.",AES))
-r+=text(PAPER,"""Not sure what to book? <b style="color:#1B1F14">Start with a free consultation</b> and leave with a plan made for your skin. Spaces each Monday are limited.""",f"padding:4px 36px 22px;font-family:{SANS};font-size:16px;line-height:26px;color:#4A4E40;")
+r+=band(PAPER,img(U,"4_aesthetics.jpg","No. 03, regenerative aesthetics with Aneesa: the winter skin reset. Next clinic day: Monday 7 December, 10am to 2pm. Microneedling, exosomes, skin boosters and polynucleotides. A free skin consultation and plan, and 20% off any treatment until 31 December.",AES))
+r+=text(PAPER,"""Not sure what to book? <b style="color:#1B1F14">Start with a free consultation</b> and leave with a plan made for your skin.""",f"padding:4px 36px 22px;font-family:{SANS};font-size:16px;line-height:26px;color:#4A4E40;")
 r+=button(PAPER,"Book your free consultation",AES,"6px 20px 10px")
 r+=text(PAPER,"Christmas hours",f"padding:40px 30px 0;font-family:{SANS};font-size:11px;line-height:16px;letter-spacing:4px;text-transform:uppercase;font-weight:600;color:#5A5E4E;")
 r+=text(PAPER,'<span style="display:inline-block;border:1px solid #C9C4B6;padding:18px 26px;"><span style="font-family:\'Bodoni Moda\',Didot,Georgia,serif;font-size:22px;line-height:30px;color:#1B1F14;">Closed Thursday 24 December<br>to Friday 1 January</span><br><span style="font-family:\'Bodoni Moda\',Didot,Georgia,serif;font-style:italic;font-size:18px;line-height:28px;color:#4A4E40;">We reopen on Saturday 2 January.</span></span>',"padding:14px 30px 0;")
