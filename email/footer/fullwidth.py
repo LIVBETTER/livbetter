@@ -45,7 +45,7 @@ FOOT_BG={"paper":("#ECE9E2","#5A5E4E","#3F4335","#1B1F14","signoff_paper.png"),
 def footer(F,bg="paper",terms=None):
     c,muted,link,strong,so=FOOT_BG[bg]
     fs="font-family:'Instrument Sans',Helvetica,Arial,sans-serif;"
-    r=band(c,f'<img src="{F}{so}" width="600" alt="See you at LB." style="display:block;width:100%;max-width:600px;height:auto;border:0;outline:none;text-decoration:none;">')
+    r=band(c,f'<img src="{F}{so}" width="600" alt="Meet you at LB." style="display:block;width:100%;max-width:600px;height:auto;border:0;outline:none;text-decoration:none;">')
     addr=(f'<span style="display:block;padding:4px 0 18px;font-size:11px;line-height:20px;letter-spacing:2px;text-transform:uppercase;color:{muted};">LIVBETTER &middot; <a href="https://maps.google.com/?q=LIVBETTER+56+London+End+Beaconsfield+HP9+2JH" target="_blank" style="color:{muted};text-decoration:none;"><span style="white-space:nowrap;">56 London End</span> &middot; <span style="white-space:nowrap;">Beaconsfield HP9 2JH</span></a><br>'
           f'<a href="https://www.joinlivbetter.com" target="_blank" style="color:{link};text-decoration:none;">joinlivbetter.com</a> &nbsp;&middot;&nbsp; <a href="https://www.instagram.com/livbetter.uk/" target="_blank" style="color:{link};text-decoration:none;">@livbetter.uk</a> &nbsp;&middot;&nbsp; <a href="https://www.instagram.com/thelivcafe/" target="_blank" style="color:{link};text-decoration:none;">@thelivcafe</a></span>')
     t=(f'<span style="display:block;padding:6px 6px 18px;font-size:11px;line-height:17px;color:{muted};">{terms}</span>' if terms else '')
