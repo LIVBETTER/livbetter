@@ -1,0 +1,27 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+html,body{margin:0;background:#ECE9E2}
+#s{width:600px;height:390px;position:relative;background:#ECE9E2;overflow:hidden}
+.stage{position:absolute;left:150px;top:196px;width:300px;height:170px;transform:rotate(-2deg);perspective:900px}
+.shadow{position:absolute;inset:0;box-shadow:0 12px 22px rgba(40,30,20,.24)}
+.back{position:absolute;inset:0;background:#0F1A06}
+.card{position:absolute;left:16px;top:14px;width:268px;height:150px;z-index:2;background:#FAF8F2;border:1px solid #D6D0C2;text-align:center;box-sizing:border-box;padding:16px 14px 0;
+  animation:rise 4.6s linear infinite;animation-play-state:paused}
+.card .a{font:500 8.5px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--soft)}
+.card .b{font-family:var(--bod);font-size:27px;line-height:1;margin-top:12px;color:var(--ink);text-transform:uppercase;letter-spacing:.02em;font-variation-settings:"opsz" 96}
+.card .c{font-family:var(--bod);font-style:italic;font-size:14px;margin-top:10px;color:var(--ink)}
+.card .r{width:40px;height:1px;background:var(--frame);margin:12px auto 0}
+.front{position:absolute;inset:0;background:var(--moss) var(--grain);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3}
+.front img{position:absolute;left:50%;top:92px;width:40px;margin-left:-20px}
+.front span{position:absolute;bottom:16px;left:0;right:0;text-align:center;font:500 8.5px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--lime)}
+.flapd{position:absolute;left:0;top:0;width:300px;height:100px;transform-origin:50% 0;z-index:4;background:#22330D;clip-path:polygon(0 0,100% 0,50% 100%);animation:fd 4.6s linear infinite;animation-play-state:paused}
+.flapu{position:absolute;left:0;top:-100px;width:300px;height:100px;transform-origin:50% 100%;z-index:1;background:#1A2809;clip-path:polygon(0 100%,100% 100%,50% 0);animation:fu 4.6s linear infinite;animation-play-state:paused}
+@keyframes fd{0%,14%{transform:scaleY(1)}22%,100%{transform:scaleY(0)}}
+@keyframes fu{0%,22%{transform:scaleY(0)}30%,100%{transform:scaleY(1)}}
+@keyframes rise{0%,30%{transform:translateY(0)}52%,100%{transform:translateY(-140px)}}
+</style></head><body>
+<div id="s"><div class="stage">
+  <div class="shadow"></div><div class="back"></div>
+  <div class="card"><div class="a">Friday 27 November</div><div class="b bod">Come in to<br>find out</div><div class="r"></div><div class="c">In store only · 56 London End</div></div>
+  <div class="flapu"></div><div class="flapd"></div>
+  <div class="front"><img src="assets/lb-white.png" alt=""><span>Friday · In store</span></div>
+</div></div></body></html>

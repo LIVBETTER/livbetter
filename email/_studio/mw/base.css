@@ -1,0 +1,21 @@
+@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa%255Bopsz,wght%255D.ttf");font-style:normal;font-weight:400 900}
+@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Italic%255Bopsz,wght%255D.ttf");font-style:italic;font-weight:400 900}
+@font-face{font-family:"Instrument Sans";src:url("../fonts/InstrumentSans%255Bwdth,wght%255D.ttf");font-weight:400 700}
+:root{--moss:#152305;--moss-deep:#0F1A06;--lime:#DAF24B;--paper:#F4F1E9;--card:#E8E3D6;--card3:#F7F5EE;--ink:#1B1F14;--muted:#3F4335;--soft:#5A5E4E;--rule:#CFC9BA;--frame:#8C8573;
+--bod:"Bodoni Moda",Didot,Georgia,serif;--sans:"Instrument Sans",Arial,sans-serif;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .18 0 0 0 0 .12 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#D9D6CF;font-family:var(--sans)}
+.sec{width:600px;position:relative;overflow:hidden}
+.moss{background:var(--moss) var(--grain);color:var(--paper)}
+.paper{background:var(--paper) var(--grain);color:var(--ink)}
+.bod{font-family:var(--bod);font-weight:400;text-transform:uppercase;font-variation-settings:"opsz" 96;letter-spacing:.02em}
+.it{font-family:var(--bod);font-style:italic;font-variation-settings:"opsz" 60}
+.lbl{font:500 10px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase}
+.pill{display:inline-block;border-radius:999px;font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:15px 30px}
+.pill.lime{background:var(--lime);color:var(--moss)}
+.pill.mossf{background:var(--moss);color:var(--paper)}
+.pill.ol{border:1px solid var(--lime);color:var(--lime)}
+.stripes{height:14px;background:linear-gradient(var(--lime) 0 5px,var(--moss) 5px 7px,var(--lime) 7px 8px,var(--moss) 8px 10px,var(--lime) 10px 11px,var(--moss) 11px)}
+.stripes.bottom{background:linear-gradient(var(--paper) 0 3px,var(--lime) 3px 4px,var(--paper) 4px 6px,var(--moss) 6px 7px,var(--paper) 7px 8px,var(--lime) 8px)}
+.tear{position:absolute;left:0;right:0;height:26px;display:block}

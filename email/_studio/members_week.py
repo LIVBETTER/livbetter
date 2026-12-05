@@ -1,0 +1,23 @@
+from fullwidth import *
+U="https://raw.githubusercontent.com/LIVBETTER/livbetter/9b5de932ddf3ee74c2ca42fb892827c09a558505/email/2026-11-24-members-week/"
+GC="https://www.joinlivbetter.com/gift-cards"; HBOT="https://www.joinlivbetter.com/hbot-packs"
+r=stripes_top()
+r+=band(MOSS,img(U,"1_masthead.jpg","Black Friday Week, 26 to 30 November. Five days of offers, ending on Cyber Monday. A £50 bonus on every £100 of gift cards, and in-store offers on Friday.",GC))
+r+=tear(U,"tear_mp.png",PAPER)
+r+=text(PAPER,"Hello {{contact.first_name}},",f"padding:30px 30px 0;font-family:{SANS};font-size:11px;line-height:16px;letter-spacing:4px;text-transform:uppercase;color:#5A5E4E;")
+r+=band(PAPER,img(U,"2_giftcards.jpg","No. 01, gift cards, 26 to 30 November: give one, get £50. For every £100 you spend, a £50 bonus card for you, up to £200 bonus on £400. Shown: a £100 gift card and a £50 bonus card. Your bonus card is added after you buy. Gift cards are sent by email, or picked up or posted from the clinic. Bonus cards can be used from 1 January 2027. Up to £200 bonus per customer. T&Cs apply. Cannot be used with any other offer or discount.",GC))
+r+=button(PAPER,"Buy a gift card",GC,"6px 20px 44px")
+r+=band(PAPER,img(U,"4a_blackfriday_top.jpg","No. 02, Black Friday, 27 November: something's waiting. In-store offers, Friday only."))
+r+=band(PAPER,img(U,"4b_envelope.gif","A LIVBETTER envelope opens and a card slides out: Friday 27 November. Come in to find out. In store only, 56 London End."))
+r+=band(PAPER,img(U,"4c_blackfriday_bottom.jpg","Come into 56 London End on Black Friday, Friday 27 November, for our in-store offers. We're keeping them a secret until then. Also on Friday: a free HydroPeptide mask when you come in for red light. Our Instagram giveaway is live now: three gift cards to win at @livbetter.uk."))
+r+=tear(U,"tear_pm.png",MOSS)
+r+=band(MOSS,img(U,"3_hbot.jpg","No. 03, Cyber Monday, 30 November only: more time in the chamber. HBOT Duo or Solo. Buy 5 sessions, get 1 free. Buy 10, get 3 free. Buy 20, get 5 free. Buy your pack on Monday 30 November only and we add your free sessions after you buy. T&Cs apply. Cannot be used with any other offer or discount.",HBOT))
+r+=button(MOSS,"Buy an HBOT pack",HBOT,"0 20px 44px")
+r+=tear(U,"tear_mp.png",PAPER)
+r+=text(PAPER,"See you this week","padding:46px 30px 0;font-family:'Bodoni Moda',Didot,Georgia,serif;font-size:34px;line-height:40px;letter-spacing:2px;text-transform:uppercase;color:#1B1F14;")
+r+=text(PAPER,"LIVBETTER &middot; 56 London End &middot; Beaconsfield HP9 2JH",f"padding:26px 30px 0;font-family:{SANS};font-size:11px;line-height:18px;letter-spacing:4px;text-transform:uppercase;color:#5A5E4E;")
+r+=text(PAPER,'<a href="https://www.joinlivbetter.com" target="_blank" style="color:#1B1F14;text-decoration:none;">joinlivbetter.com</a> &middot; @livbetter.uk &middot; 01494 313616',f"padding:8px 30px 0;font-family:{SANS};font-size:16px;line-height:24px;color:#1B1F14;")
+r+=text(PAPER,"Gift card bonus: for every £100 spent on LIVBETTER gift cards from 26 to 30 November 2026, get a £50 bonus card, up to £200 bonus per customer. The bonus card is added after purchase and can be used from 1 January 2027. HBOT packs: buy 5, 10 or 20 HBOT sessions (Duo or Solo) on Monday 30 November 2026 only and get 1, 3 or 5 free sessions, added after purchase. Free HydroPeptide mask with a red light session on Friday 27 November 2026, one per person, while stocks last. Instagram giveaway terms are on the post. Offers cannot be used with any other offer or discount. Treatments are for over-18s only. T&amp;Cs apply.",f"padding:24px 40px 22px;font-family:{SANS};font-size:12px;line-height:19px;color:#5A5E4E;")
+r+=text(PAPER,'No longer want these emails? <a href="{{email.unsubscribe_link}}" target="_blank" style="color:#1B1F14;text-decoration:underline;">Unsubscribe</a>',f"padding:0 30px 26px;font-family:{SANS};font-size:12px;line-height:20px;color:#5A5E4E;")
+r+=stripes_bottom()
+open("members_week.html","w").write(page("Black Friday Week starts today: £50 on every £100","Starting today: a £50 bonus on every £100 of gift cards, in-store offers on Friday, and free HBOT sessions on Cyber Monday.",r))
