@@ -15,7 +15,7 @@ BOD = "'Bodoni Moda',Didot,Georgia,serif"
 
 TERMS = ("Membership offer: for new members who join between 1 and 31 January 2027. Pay for your first three months and your fourth month is free. "
          "LIVResident can be shared between two people and LIVUltimate between up to three; prices per person assume the membership is shared. "
-         "Juice Club: weekly subscription, pause, skip or cancel any time before the Saturday 8pm cut-off; boxes already locked are charged. "
+         "Juice Club: weekly subscription, cancel any time before the Saturday 8pm cut-off; boxes already locked are charged. "
          "Research quoted: Lally et al., European Journal of Social Psychology, 2010. Treatments are for over-18s only. T&amp;Cs apply.")
 
 r = stripes_top()
@@ -30,7 +30,7 @@ r += text(PAPER, f'<span style="font-family:{SANS};font-size:14px;line-height:22
           "padding:6px 30px 40px;")
 r += tear(T, "t2_pm.png", MOSS)
 r += band(MOSS, img(U, "3_juice.jpg",
-    "Dry January? Start with the Juice Club. After the festive season, let us do the work. Cold-pressed juices, picked by you every week. 3 juices £24 a week, 5 juices £38, 7 juices £49. Pick by Saturday, delivered Monday within a mile of Beaconsfield, or collect from The LIV Café. Pause, skip or cancel any time.", JC))
+    "Dry January? Start with the Juice Club. After the festive season, let us do the work. Cold-pressed juices, picked by you every week. 3 juices £24 a week, 5 juices £38, 7 juices £49. Pick by Saturday, delivered Monday within a mile of Beaconsfield, or collect from The LIV Café. Cancel any time.", JC))
 r += button(MOSS, "Join the Juice Club", JC, "26px 20px 44px")
 r += tear(T, "t2_mp.png", PAPER)
 r += text(PAPER,
