@@ -26,7 +26,7 @@ r += text(PAPER, f'<span style="display:block;font-family:{SANS};font-size:15px;
           "padding:0 40px 40px;")
 r += tear(T, "t2_pm.png", MOSS)
 r += band(MOSS, img(U, "4_experiences.jpg",
-    "Or give an experience: gifts they'll book themselves. Put any of these on a gift card, in any amount. The Discovery, four signature therapies in one visit, £129. HBOT DUO for two, sixty minutes, £130. Infrared sauna for two, thirty minutes, £40. Juice Club, cold-pressed juices every week, from £24 a week. Coffee Subscription, a coffee every weekday at The LIV Café, £30 a month.", GC))
+    "Or give an experience: gifts they'll book themselves. Put any of these on a gift card, in any amount. The Discovery, four signature therapies in one visit, £129. HBOT DUO for two, sixty minutes, £130. Infrared sauna for two, thirty minutes, £40. Juice Club, start the new year right with cold-pressed juices every week, from £24 a week. Coffee Subscription, a coffee every weekday at The LIV Café, £30 a month.", GC))
 r += button(MOSS, "Give a gift card", GC, "10px 20px 44px")
 r += tear(T, "t2_mp.png", PAPER)
 r += text(PAPER,
