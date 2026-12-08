@@ -19,14 +19,8 @@ TERMS = ("Membership offer: for new members who join between 1 and 31 January 20
          "Research quoted: Lally et al., European Journal of Social Psychology, 2010. Treatments are for over-18s only. T&amp;Cs apply.")
 
 r = stripes_top()
-HERO_PHOTO = "Sunlit HBOT chairs at LIVBETTER. New members, offer ends 31 January."
-r += band(MOSS, img(U, "1a_top.jpg", "January only."))
-r += (f'<tr class="dk"><td bgcolor="{MOSS}" style="background-color:{MOSS};font-size:0;line-height:0;">'
-      f'<a href="{MEM}" target="_blank" style="text-decoration:none;"><img src="{U}1w_photo.jpg" width="600" alt="{HERO_PHOTO}" '
-      f'style="display:block;width:100%;height:auto;border:0;outline:none;text-decoration:none;"></a></td></tr>\n')
-r += band(MOSS, img(U, "1m_photo.jpg", HERO_PHOTO, MEM)).replace("<tr>", '<tr class="mb" style="display:none;mso-hide:all;">', 1)
-r += band(MOSS, img(U, "1c_text.jpg",
-    "New year, new you: your fourth month is free. Join LIVBETTER in January, pay for three months and we'll give you the fourth. 66 days to build a habit. 120 days with us, you pay for 90. Last day to join, 31 January.", MEM))
+r += band(MOSS, img(U, "1_hero.jpg",
+    "January only. New members, offer ends 31 January. New year, new you: your fourth month is free. Join LIVBETTER in January, pay for three months and we'll give you the fourth. 66 days to build a habit. 120 days with us, you pay for 90. Last day to join, 31 January.", MEM))
 r += button(MOSS, "Start your membership", MEM, "6px 20px 40px")
 r += tear(T, "t2_mp.png", PAPER)
 r += band(PAPER, img(U, "2_membership.jpg",
@@ -48,6 +42,5 @@ r += footer(F, "paper", TERMS)
 html = page("New year, new you", "Your fourth month free when you join LIVBETTER in January. Plus the Juice Club for Dry January.", r)
 html = html.replace("body{margin:0;padding:0;background:#ECE9E2;}", "body{margin:0;padding:0;background:#172507;}") \
            .replace('<body style="margin:0;padding:0;background:#ECE9E2;">', '<body style="margin:0;padding:0;background:#172507;">')
-html = html.replace("@media (max-width:620px){", "@media (max-width:620px){.dk{display:none!important;} .mb{display:table-row!important;} ", 1)
 open(OUT, "w").write(html)
 print("wrote", OUT)
