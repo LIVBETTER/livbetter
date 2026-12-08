@@ -8,14 +8,16 @@ F = sys.argv[2] if len(sys.argv) > 2 else "../footer/"
 T = sys.argv[3] if len(sys.argv) > 3 else "../2026-12-01-gift-of-feeling-better/"
 OUT = sys.argv[4] if len(sys.argv) > 4 else "email.html"
 
-WA = "https://wa.me/447517271951?text=Hi%20LIVBETTER%2C%20I%27d%20like%20to%20book%20my%20members%27%20red%20light%20session"
+WA = "https://wa.me/447517271951"
+BOOK = "https://momence.com/appointments/43664?boardId=276215"
+CODE = "MEMBERS2026"
 INK = "#1B1F14"; BODY = "#4A4E40"
 BOD = "'Bodoni Moda',Didot,Georgia,serif"
 
 TERMS = ("One drink from The LIV Caf&eacute; menu and one full-body red light session per member, on us. "
          "For current LIVBETTER members, including each person on a shared membership. "
          "Use by Wednesday 23 December 2026 (we close from 24 December to 1 January). "
-         "Red light sessions are subject to availability. Not exchangeable for cash and cannot be transferred.")
+         "Code MEMBERS2026 gives one free full-body red light session per member. Sessions are subject to availability. Not exchangeable for cash and cannot be transferred.")
 
 def step(n, title, body):
     return text(PAPER,
@@ -36,11 +38,18 @@ r += text(PAPER, "Here&#39;s how to claim them.",
 r += step("01 &middot; The LIV Caf&eacute;", "Your drink",
     "Any drink on the menu, including the Christmas specials. Just mention this email at the counter.")
 r += step("02 &middot; Full-body red light", "Your session",
-    "Book with the front desk next time you&#39;re in, or message us on WhatsApp on "
-    f"<a href=\"{WA}\" target=\"_blank\" style=\"color:{INK};text-decoration:none;white-space:nowrap;\"><b>07517 271951</b></a>. "
-    "Tell us it&#39;s your members&#39; session.")
-r += button(PAPER, "Book your red light", WA, "0 20px 40px")
-r += band(PAPER, img(U, "2_redlight.jpg", "The full-body red light bed at LIVBETTER, glowing red."))
+    "Book online and enter this code at checkout. Or book with the front desk, or on WhatsApp on "
+    f"<a href=\"{WA}\" target=\"_blank\" style=\"color:{INK};text-decoration:none;white-space:nowrap;\"><b>07517 271951</b></a>.")
+r += text(PAPER,
+    f'<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;"><tr><td style="border:1px solid #1B1F14;padding:4px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="border:1px solid #9A9C8E;padding:14px 30px;text-align:center;">'
+    f'<span style="display:block;font-family:{SANS};font-size:10px;line-height:14px;letter-spacing:4px;text-transform:uppercase;color:#5A5E4E;">Your code</span>'
+    f'<span style="display:block;font-family:{BOD};font-size:30px;line-height:38px;letter-spacing:3px;color:{INK};padding-top:4px;">{CODE}</span>'
+    '</td></tr></table></td></tr></table>',
+    "padding:0 30px 28px;")
+r += button(PAPER, "Book your red light", BOOK, "0 20px 40px")
+ALT="The full-body red light bed at LIVBETTER, glowing red."
+r += f'<tr class="dk"><td bgcolor="{PAPER}" align="center" style="background-color:{PAPER};font-size:0;line-height:0;"><a href="{BOOK}" target="_blank"><img src="{U}2w_redlight.jpg" width="600" alt="{ALT}" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>\n'
+r += band(PAPER, img(U, "2_redlight.jpg", ALT, BOOK)).replace("<tr>", '<tr class="mb" style="display:none;mso-hide:all;">', 1)
 r += text(PAPER,
     f'<span style="display:block;font-family:{BOD};font-style:italic;font-size:22px;line-height:32px;color:{INK};">'
     "Thank you for being part of LIVBETTER this year.<br>We can&#39;t wait to see you.</span>",
@@ -49,6 +58,7 @@ r += footer(F, "paper", TERMS)
 
 html = page("Thank you, from all of us at LB",
             "A drink and a full-body red light session, on us, before Christmas.", r)
+html = html.replace("@media (max-width:620px){", "@media (max-width:620px){.dk{display:none!important;} .mb{display:table-row!important;} ", 1)
 html = html.replace("body{margin:0;padding:0;background:#ECE9E2;}", "body{margin:0;padding:0;background:#172507;}") \
            .replace('<body style="margin:0;padding:0;background:#ECE9E2;">', '<body style="margin:0;padding:0;background:#172507;">')
 open(OUT, "w").write(html)
