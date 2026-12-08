@@ -46,7 +46,7 @@ r += band(PAPER, img(U, "8_giftcard.gif", "A LIVBETTER digital gift card, from �
 r += band(PAPER, img(U, "s_gift.jpg",
     "Still shopping? There's still time. Digital gift cards from £30, any amount, sent by email in minutes. Gift ideas: HBOT DUO for two, the sauna suite for two, or The Discovery, £129, for someone new.", GC))
 r += button(PAPER, "Buy a gift card", GC, "6px 20px 30px")
-CAFE_MENU = "https://www.joinlivbetter.com/cafe-menu"
+CAFE_MENU = "https://www.joinlivbetter.com/cafe#cafe-menu"
 def item(name, note):
     return (f'<span style="display:block;padding-top:16px;font-family:\'Bodoni Moda\',Didot,Georgia,serif;font-size:22px;line-height:28px;text-transform:uppercase;letter-spacing:1px;color:#F4F1E9;">{name}</span>'
             f'<span style="display:block;font-family:\'Bodoni Moda\',Didot,Georgia,serif;font-style:italic;font-size:17px;line-height:24px;color:#B9C0A6;padding-top:4px;">{note}</span>')
