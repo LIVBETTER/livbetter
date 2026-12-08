@@ -23,6 +23,7 @@ r += band(MOSS, img(U, "1_hero.gif", HERO_ALT)).replace("<tr>", '<tr class="mb" 
 _unused = band(MOSS, img(U, "1_hero.gif",
     "Merry Christmas from all of us at LIVBETTER, with twinkling string lights. Thank you for every session, every coffee and every hello this year. We hope your Christmas is restful, warm and full of the people you love. Meet you in the new year."))
 r += tear(T, "t2_mp.png", PAPER)
+r += band(PAPER, img(U, "1b_note.jpg", "A photo of Patrick and Olivia, founders of LIVBETTER. A note from us: This year has been one to remember, and that's because of you. Thank you for trusting us with your time and your wellbeing. Have a restful Christmas with the people you love, and we'll meet you in the new year. Patrick and Olivia."))
 r += band(PAPER, img(U, "2_hbot.jpg",
     "Last three days: start with HBOT. Buy a pack by Thursday 24 December and we add the free sessions after you buy. Buy 5, get 1 free, £450. Buy 10, get 3 free, £805. Buy 20, get 5 free, £1,500.", HP))
 r += button(PAPER, "Choose your pack", HP, "4px 20px 44px")
