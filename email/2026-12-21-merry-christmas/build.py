@@ -16,7 +16,11 @@ TERMS = ("HBOT packs: offer runs until 24 December 2026. Buy a pack of 5, 10 or 
          "Treatments are for over-18s only. T&amp;Cs apply.")
 
 r = stripes_top()
-r += band(MOSS, img(U, "1_hero.gif",
+HERO_ALT = ("Merry Christmas from all of us at LIVBETTER, with twinkling string lights. Thank you for every session, every coffee and every hello this year. "
+            "We hope your Christmas is restful, warm and full of the people you love. Meet you in the new year.")
+r += band(MOSS, img(U, "1_hero_dk.gif", HERO_ALT)).replace("<tr>", '<tr class="dk">', 1)
+r += band(MOSS, img(U, "1_hero.gif", HERO_ALT)).replace("<tr>", '<tr class="mb" style="display:none;mso-hide:all;">', 1)
+_unused = band(MOSS, img(U, "1_hero.gif",
     "Merry Christmas from all of us at LIVBETTER, with twinkling string lights. Thank you for every session, every coffee and every hello this year. We hope your Christmas is restful, warm and full of the people you love. Meet you in the new year."))
 r += tear(T, "t2_mp.png", PAPER)
 r += band(PAPER, img(U, "2_hbot.jpg",
@@ -29,6 +33,7 @@ r += button(MOSS, "Members: book on WhatsApp", WA, "4px 20px 44px")
 r += footer(F, "moss", TERMS)
 
 html = page("Merry Christmas from LIVBETTER", "Last three days for free HBOT sessions, and our Christmas hours.", r)
+html = html.replace("@media (max-width:620px){", "@media (max-width:620px){.dk{display:none!important;} .mb{display:table-row!important;} ", 1)
 html = html.replace("body{margin:0;padding:0;background:#ECE9E2;}", "body{margin:0;padding:0;background:#172507;}") \
            .replace('<body style="margin:0;padding:0;background:#ECE9E2;">', '<body style="margin:0;padding:0;background:#172507;">')
 open(OUT, "w").write(html)
