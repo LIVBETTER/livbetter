@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{margin:0}
+.p{background:#ECE9E2;color:#1B1F14;width:600px}
+.m{background:#172507;color:#F4F1E9;width:600px}
+.hero{text-align:center;padding:40px 30px 34px}
+.hero .logo{width:40px;height:40px;background:#172507;border-radius:50%;padding:6px;display:block;margin:0 auto 22px}
+.hero .k{font:500 10px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:#3F4335}
+.hero h1{font-family:var(--bod);font-weight:400;text-transform:uppercase;font-size:46px;line-height:1;margin:18px 0 0;font-variation-settings:"opsz" 96;letter-spacing:.01em}
+.hero p{font-family:var(--bod);font-style:italic;font-size:19px;line-height:1.35;margin:16px auto 0;max-width:440px;color:#3F4335}
+.row{display:flex;gap:22px;padding:30px 36px 32px;border-top:1px solid #CFC9BA;align-items:flex-start}
+.row .num{width:200px;flex:none;text-align:center}
+.row .n{font-family:var(--bod);font-size:78px;line-height:.9;font-variation-settings:"opsz" 96;letter-spacing:-.01em}
+.row .u{font:500 8.5px/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#3F4335;margin:8px 0 14px}
+.row img{width:200px;height:150px;object-fit:cover;display:block}
+.row .t{flex:1;padding-top:30px}
+.row .t .k{font:600 9.5px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:#6B7A2A}
+.row .t h3{font-family:var(--bod);font-weight:400;text-transform:uppercase;font-size:25px;line-height:1.05;margin:10px 0 12px;font-variation-settings:"opsz" 96}
+.row .t p{font:400 14.5px/1.6 var(--sans);color:#3F4335;margin:0}
+/* stacked phone version */
+.stk{padding:32px 34px 30px;border-top:1px solid #CFC9BA;text-align:center}
+.stk .n{font-family:var(--bod);font-size:96px;line-height:.9;font-variation-settings:"opsz" 96}
+.stk .u{font:500 11px/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#3F4335;margin:10px 0 20px}
+.stk img{width:532px;height:300px;object-fit:cover;display:block}
+.stk .k{font:600 12px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:#6B7A2A;margin-top:24px}
+.stk h3{font-family:var(--bod);font-weight:400;text-transform:uppercase;font-size:34px;line-height:1.05;margin:12px 0 14px;font-variation-settings:"opsz" 96}
+.stk p{font:400 19px/1.55 var(--sans);color:#3F4335;margin:0}
+.ofx{text-align:center;padding:40px 36px 26px}
+.ofx .k{font:500 10px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:#DAF24B}
+.ofx h2{font-family:var(--bod);font-weight:400;text-transform:uppercase;font-size:44px;line-height:1;margin:16px 0 0;font-variation-settings:"opsz" 96}
+.ofx p{font-family:var(--bod);font-style:italic;font-size:18px;margin:12px 0 0;color:rgba(244,241,233,.85)}
+.pk{display:flex;gap:12px;margin-top:26px}
+.pk>div{flex:1;border:1px solid rgba(244,241,233,.4);padding:5px}
+.pk>div>div{border:1px solid rgba(244,241,233,.18);padding:16px 6px 14px}
+.pk .a{font-family:var(--bod);font-size:30px;line-height:1;font-variation-settings:"opsz" 96}
+.pk .b{font:600 9.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#DAF24B;margin-top:10px}
+.pk .c{font-family:var(--bod);font-size:20px;margin-top:10px}
+.gift{text-align:center;padding:38px 36px 22px}
+.gift .k{font:600 10px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#6B7A2A}
+.gift h2{font-family:var(--bod);font-weight:400;text-transform:uppercase;font-size:38px;line-height:1.02;margin:14px 0 0;font-variation-settings:"opsz" 96}
+.gift p{font-family:var(--bod);font-style:italic;font-size:19px;line-height:1.4;margin:14px auto 0;max-width:460px;color:#3F4335}
+.ideas{display:flex;gap:10px;margin-top:24px}
+.ideas>div{flex:1;border:1px solid #1B1F14;padding:4px}
+.ideas>div>div{border:1px solid #9A9C8E;padding:14px 6px 12px;min-height:66px}
+.ideas .a{font-family:var(--bod);font-size:17px;line-height:1.1;text-transform:uppercase;font-variation-settings:"opsz" 96}
+.ideas .b{font:500 8.5px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#5A5E4E;margin-top:8px}
+</style></head><body>
+
+<div class="p" id="s_hero"><div class="hero">
+  <img class="logo" src="assets/lb-white.png" alt="">
+  <div class="k">Three numbers worth knowing</div>
+  <h1>The science of<br>feeling better</h1>
+  <p>What the research found about hyperbaric oxygen, sauna and red light.</p>
+</div></div>
+
+<div class="p" id="r1"><div class="row"><div class="num"><div class="n">37%</div><div class="u">Fewer senescent T cells</div><img src="assets/hbot_one.jpg"></div>
+<div class="t"><div class="k">Hyperbaric oxygen</div><h3>Younger at a cellular level</h3><p>After 60 HBOT sessions, healthy adults over 64 had longer telomeres (up to 38%) and 37% fewer senescent T cells, the worn-out cells linked to ageing. Hachmo et al., 2020.</p></div></div></div>
+
+<div class="p" id="r2"><div class="row"><div class="num"><div class="n">40%</div><div class="u">Lower risk of death</div><img src="assets/ph-sauna-amber.jpg"></div>
+<div class="t"><div class="k">Sauna</div><h3>A 20-year habit worth having</h3><p>Finnish men who used a sauna 4 to 7 times a week had a 40% lower risk of death from any cause, and 63% lower risk of sudden cardiac death, than once-a-week users. Laukkanen et al., 2015 (traditional sauna).</p></div></div></div>
+
+<div class="p" id="r3"><div class="row"><div class="num"><div class="n">63%</div><div class="u">More melatonin</div><img src="assets/ph-red-light.jpg"></div>
+<div class="t"><div class="k">Red light</div><h3>Sleep, recovery and skin</h3><p>Two weeks of nightly whole-body red light: better sleep and 63% more melatonin than placebo (Zhao et al., 2012). After 30 sessions, experts rated wrinkles better in 69% of people (Wunsch &amp; Matuschka, 2014).</p></div></div></div>
+
+<div class="p" id="m1"><div class="stk"><div class="n">37%</div><div class="u">Fewer senescent T cells</div><img src="assets/hbot_one.jpg"><div class="k">Hyperbaric oxygen</div><h3>Younger at a cellular level</h3><p>After 60 HBOT sessions, healthy adults over 64 had longer telomeres (up to 38%) and 37% fewer senescent T cells, the worn-out cells linked to ageing. Hachmo et al., 2020.</p></div></div>
+
+<div class="p" id="m2"><div class="stk"><div class="n">40%</div><div class="u">Lower risk of death</div><img src="assets/ph-sauna-amber.jpg"><div class="k">Sauna</div><h3>A 20-year habit worth having</h3><p>Finnish men who used a sauna 4 to 7 times a week had a 40% lower risk of death from any cause, and 63% lower risk of sudden cardiac death, than once-a-week users. Laukkanen et al., 2015 (traditional sauna).</p></div></div>
+
+<div class="p" id="m3"><div class="stk"><div class="n">63%</div><div class="u">More melatonin</div><img src="assets/ph-red-light.jpg"><div class="k">Red light</div><h3>Sleep, recovery and skin</h3><p>Two weeks of nightly whole-body red light: better sleep and 63% more melatonin than placebo (Zhao et al., 2012). After 30 sessions, experts rated wrinkles better in 69% of people (Wunsch &amp; Matuschka, 2014).</p></div></div>
+
+<div class="m" id="s_offer"><div class="ofx"><div class="k">Until 24 December</div><h2>Start with HBOT</h2><p>Buy a pack and we add the free sessions after you buy.</p>
+<div class="pk"><div><div><div class="a">Buy 5</div><div class="b">+1 free</div><div class="c">£450</div></div></div><div><div><div class="a">Buy 10</div><div class="b">+3 free</div><div class="c">£805</div></div></div><div><div><div class="a">Buy 20</div><div class="b">+5 free</div><div class="c">£1,500</div></div></div></div></div></div>
+
+<div class="p" id="s_gift"><div class="gift"><div class="k">Still shopping?</div><h2>There&rsquo;s still time</h2><p>Digital gift cards from £30, any amount, sent by email in minutes. Or pick an idea for someone on your list:</p>
+<div class="ideas"><div><div><div class="a">HBOT DUO</div><div class="b">For two</div></div></div><div><div><div class="a">Sauna suite</div><div class="b">For two</div></div></div><div><div><div class="a">The Discovery</div><div class="b">£129, for someone new</div></div></div></div></div></div>
+
+</body></html>
