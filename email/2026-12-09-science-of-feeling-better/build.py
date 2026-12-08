@@ -53,11 +53,11 @@ r += tear(TEARS, "t2_pm.png", MOSS)
 r += text(MOSS,
     f'<span style="display:block;font-family:{SANS};font-size:11px;letter-spacing:4px;text-transform:uppercase;font-weight:600;color:#DAF24B;">The LIV Caf&eacute; &middot; This week</span>'
     f'<span style="display:block;font-family:\'Bodoni Moda\',Didot,Georgia,serif;font-size:38px;line-height:44px;text-transform:uppercase;color:#F4F1E9;padding-top:14px;">What&rsquo;s on the menu</span>'
-    + item("Chocolate banana muffins", "Fresh from the counter")
-    + item("Energy balls", "A small something before or after your session")
-    + item("Giant couscous salad", "Wholemeal couscous, roasted veg and tahini yoghurt"),
+    + item("GF chocolate banana muffins", "Gluten-free, fresh from the counter")
+    + item("GF energy balls", "Gluten-free, a small something before or after your session")
+    + item("Wholemeal couscous salad", "With roasted veg and tahini yoghurt"),
     "padding:40px 36px 26px;")
-r += band(MOSS, img(U, "7_salad.jpg", "Giant couscous salad with wholemeal couscous, roasted veg and tahini yoghurt, on a cream plate at The LIV Café.", CAFE_MENU), "0 36px 8px")
+r += band(MOSS, img(U, "7_salad.jpg", "Wholemeal couscous salad with roasted veg and tahini yoghurt, on a cream plate at The LIV Café.", CAFE_MENU), "0 36px 8px")
 r += button(MOSS, "See the full menu", CAFE_MENU, "8px 20px 40px")
 r += tear(TEARS, "t2_mp.png", PAPER)
 r += text(PAPER,
