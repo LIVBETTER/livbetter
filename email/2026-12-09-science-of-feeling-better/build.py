@@ -9,8 +9,8 @@ TEARS = sys.argv[4] if len(sys.argv) > 4 else "../2026-12-01-gift-of-feeling-bet
 
 HP = "https://www.joinlivbetter.com/hbot-packs"
 GC = "https://www.joinlivbetter.com/gift-cards"
-BOOK = "https://momence.com/appointments/43664?boardId=276215"
-HBOT = "https://momence.com/appointments/43664?boardId=181696"
+BOOK = "https://momence.com/appointments/43664"
+HBOT = "https://momence.com/appointments/43664?boardId=45105"
 ACU = "https://momence.com/appointments/43664?boardId=178856"
 INK = "#1B1F14"; BODY = "#4A4E40"
 
