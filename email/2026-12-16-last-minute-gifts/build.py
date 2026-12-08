@@ -21,11 +21,12 @@ r += tear(T, "t2_mp.png", PAPER)
 r += band(PAPER, img(U, "2_giftcard.gif", "A LIVBETTER digital gift card, from £30, sent in minutes, sparkling.", GC), "10px 0 0")
 r += band(PAPER, img(U, "3_stocking.jpg",
     "Stocking fillers, small and very well received. Pick them up at the desk at 56 London End. Collagel+ Face Mask £12. LIVBETTER KeepCup £25. Solar Dew SPF 30 £58. Resurface and Repair Pads £75."))
+r += band(PAPER, img(U, "3b_hydropeptide.jpg", "HydroPeptide favourites, the professional skincare we use in clinic, to take home. Exfoliating Cleanser £42. Power Lift £94. Collagen Reactivate PM £115. Power Serum £131."))
 r += text(PAPER, f'<span style="display:block;font-family:{SANS};font-size:15px;line-height:24px;color:{BODY};">Open until <b style="color:{INK};">Wednesday 23 December</b>. Call <a href="tel:+441494313616" style="color:{INK};text-decoration:none;white-space:nowrap;">01494 313616</a> to put something aside.</span>',
           "padding:0 40px 40px;")
 r += tear(T, "t2_pm.png", MOSS)
 r += band(MOSS, img(U, "4_experiences.jpg",
-    "Or give an experience: gifts they'll book themselves. Put any of these on a gift card, in any amount. The Discovery, four signature therapies in one visit, £129. HBOT DUO for two, sixty minutes, £130. Infrared sauna for two, thirty minutes, £40. Coffee Subscription, a coffee every weekday at The LIV Café, £30 a month.", GC))
+    "Or give an experience: gifts they'll book themselves. Put any of these on a gift card, in any amount. The Discovery, four signature therapies in one visit, £129. HBOT DUO for two, sixty minutes, £130. Infrared sauna for two, thirty minutes, £40. Juice Club, cold-pressed juices every week, from £24 a week. Coffee Subscription, a coffee every weekday at The LIV Café, £30 a month.", GC))
 r += button(MOSS, "Give a gift card", GC, "10px 20px 44px")
 r += tear(T, "t2_mp.png", PAPER)
 r += text(PAPER,
