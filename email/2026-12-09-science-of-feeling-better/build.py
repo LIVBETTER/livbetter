@@ -41,6 +41,7 @@ r += button(PAPER, "Book your first session", BOOK, "6px 20px 40px")
 r += band(MOSS, img(U, "s_offer.jpg",
     "Until 24 December: start with HBOT. Buy a pack and we add the free sessions after you buy. Buy 5, get 1 free, £450. Buy 10, get 3 free, £805. Buy 20, get 5 free, £1,500.", HP))
 r += button(MOSS, "Choose your pack", HP, "0 20px 44px")
+r += band(PAPER, img(U, "8_giftcard.gif", "A LIVBETTER digital gift card, from £30, sent in minutes, sparkling.", GC), "26px 0 0")
 r += band(PAPER, img(U, "s_gift.jpg",
     "Still shopping? There's still time. Digital gift cards from £30, any amount, sent by email in minutes. Gift ideas: HBOT DUO for two, the sauna suite for two, or The Discovery, £129, for someone new.", GC))
 r += button(PAPER, "Buy a gift card", GC, "6px 20px 30px")
