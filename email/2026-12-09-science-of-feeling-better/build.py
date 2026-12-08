@@ -5,6 +5,7 @@ from fullwidth import *
 U = sys.argv[1] if len(sys.argv) > 1 else ""
 F = sys.argv[2] if len(sys.argv) > 2 else "../footer/"
 OUT = sys.argv[3] if len(sys.argv) > 3 else "email.html"
+TEARS = sys.argv[4] if len(sys.argv) > 4 else "../2026-12-01-gift-of-feeling-better/"
 
 HP = "https://www.joinlivbetter.com/hbot-packs"
 GC = "https://www.joinlivbetter.com/gift-cards"
@@ -43,16 +44,31 @@ r += button(MOSS, "Choose your pack", HP, "0 20px 44px")
 r += band(PAPER, img(U, "s_gift.jpg",
     "Still shopping? There's still time. Digital gift cards from £30, any amount, sent by email in minutes. Gift ideas: HBOT DUO for two, the sauna suite for two, or The Discovery, £129, for someone new.", GC))
 r += button(PAPER, "Buy a gift card", GC, "6px 20px 30px")
+CAFE_MENU = "https://www.joinlivbetter.com/cafe-menu"
+def item(name, note):
+    return (f'<span style="display:block;padding-top:16px;font-family:\'Bodoni Moda\',Didot,Georgia,serif;font-size:22px;line-height:28px;text-transform:uppercase;letter-spacing:1px;color:#F4F1E9;">{name}</span>'
+            f'<span style="display:block;font-family:\'Bodoni Moda\',Didot,Georgia,serif;font-style:italic;font-size:17px;line-height:24px;color:#B9C0A6;padding-top:4px;">{note}</span>')
+r += tear(TEARS, "t2_pm.png", MOSS)
+r += text(MOSS,
+    f'<span style="display:block;font-family:{SANS};font-size:11px;letter-spacing:4px;text-transform:uppercase;font-weight:600;color:#DAF24B;">The LIV Caf&eacute; &middot; This week</span>'
+    f'<span style="display:block;font-family:\'Bodoni Moda\',Didot,Georgia,serif;font-size:38px;line-height:44px;text-transform:uppercase;color:#F4F1E9;padding-top:14px;">What&rsquo;s on the menu</span>'
+    + item("Chocolate banana muffins", "Fresh from the counter")
+    + item("Energy balls", "A small something before or after your session")
+    + item("Giant couscous salad", "With roasted veg and tahini dressing"),
+    "padding:40px 36px 26px;")
+r += band(MOSS, img(U, "7_salad.jpg", "Giant couscous salad with roasted veg and tahini dressing, on a cream plate at The LIV Café.", CAFE_MENU), "0 36px 8px")
+r += button(MOSS, "See the full menu", CAFE_MENU, "8px 20px 40px")
+r += tear(TEARS, "t2_mp.png", PAPER)
 r += text(PAPER,
-    f'<span style="display:block;border-top:1px solid #CFC9BA;padding-top:24px;font-family:{SANS};font-size:11px;letter-spacing:4px;text-transform:uppercase;font-weight:600;color:#6B7A2A;">Also in December</span>'
+    f'<span style="display:block;border-top:1px solid #CFC9BA;padding-top:0;border-top:0;font-family:{SANS};font-size:11px;letter-spacing:4px;text-transform:uppercase;font-weight:600;color:#6B7A2A;">Also in December</span>'
     f'<span style="display:block;font-family:{SANS};font-size:16px;line-height:26px;color:{BODY};padding-top:10px;">'
     f'<b style="color:{INK};">10% off acupuncture with Dr Ruzeen</b>, all month. '
     f'<a href="{ACU}" target="_blank" style="color:{INK};text-decoration:underline;">Book acupuncture</a></span>',
-    "padding:0 40px 36px;")
+    "padding:34px 40px 36px;")
 r += footer(F, "paper", TERMS)
 
 html = page("The science of feeling better",
-            "Three numbers worth knowing, plus HBOT packs with free sessions until 24 December.", r)
+            "Three numbers worth knowing, HBOT packs with free sessions until 24 December, and this week at The LIV Café.", r)
 html = html.replace("@media (max-width:620px){", "@media (max-width:620px){.dk{display:none!important;} .mb{display:table-row!important;} ", 1)
 html = html.replace("body{margin:0;padding:0;background:#ECE9E2;}", "body{margin:0;padding:0;background:#172507;}") \
            .replace('<body style="margin:0;padding:0;background:#ECE9E2;">', '<body style="margin:0;padding:0;background:#172507;">')
