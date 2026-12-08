@@ -28,12 +28,12 @@ def step(n, title, body):
 
 r = stripes_top()
 r += band(MOSS, img(U, "1_thanks.jpg",
-    "For our members. Thank you so much for your business and for supporting us this year. Two things are on us: "
+    "To every LIVBETTER member. Thank you so much for being a LIVBETTER member, and for supporting us this year. As a member, two things are on us: "
     "a drink at The LIV Café and a full-body red light session. Any time before we close for Christmas on Thursday 24 December."))
 r += tear(T, "t2_mp.png", PAPER)
 r += text(PAPER, "Hello {{contact.first_name}},",
     f"padding:34px 30px 6px;font-family:{SANS};font-size:11px;line-height:16px;letter-spacing:4px;text-transform:uppercase;color:#5A5E4E;")
-r += text(PAPER, "Here&#39;s how to claim them.",
+r += text(PAPER, "Here&#39;s how to claim your member gifts.",
     f"padding:6px 30px 34px;font-family:{BOD};font-style:italic;font-size:22px;line-height:30px;color:{INK};")
 r += step("01 &middot; The LIV Caf&eacute;", "Your drink",
     "Any drink on the menu, including the Christmas specials. Just mention this email at the counter.")
@@ -52,12 +52,12 @@ r += f'<tr class="dk"><td bgcolor="{PAPER}" align="center" style="background-col
 r += band(PAPER, img(U, "2_redlight.jpg", ALT, BOOK)).replace("<tr>", '<tr class="mb" style="display:none;mso-hide:all;">', 1)
 r += text(PAPER,
     f'<span style="display:block;font-family:{BOD};font-style:italic;font-size:22px;line-height:32px;color:{INK};">'
-    "Thank you for being part of LIVBETTER this year.<br>We can&#39;t wait to see you.</span>",
+    "Thank you for being a LIVBETTER member this year.<br>We can&#39;t wait to see you.</span>",
     "padding:36px 40px 4px;")
 r += footer(F, "paper", TERMS)
 
 html = page("Thank you, from all of us at LB",
-            "A drink and a full-body red light session, on us, before Christmas.", r)
+            "For our members: a drink and a full-body red light session, on us, before Christmas.", r)
 html = html.replace("@media (max-width:620px){", "@media (max-width:620px){.dk{display:none!important;} .mb{display:table-row!important;} ", 1)
 html = html.replace("body{margin:0;padding:0;background:#ECE9E2;}", "body{margin:0;padding:0;background:#172507;}") \
            .replace('<body style="margin:0;padding:0;background:#ECE9E2;">', '<body style="margin:0;padding:0;background:#172507;">')
