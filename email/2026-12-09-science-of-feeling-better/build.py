@@ -33,6 +33,7 @@ A = {
 LINK = {"1": HBOT, "2": BOOK, "3": BOOK}
 
 r = stripes_top()
+r += band(MOSS, img(U, "s_top.jpg", "LIVBETTER, the research, 56 London End. The LB logo in a Christmas wreath."))
 r += band(PAPER, img(U, "s_hero.jpg", A["hero"]))
 for i in "123":
     r += dk(band(PAPER, img(U, f"r{i}.jpg", A[i], LINK[i])))
