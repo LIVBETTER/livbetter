@@ -49,7 +49,7 @@ r += button(MOSS, "Join the Coffee Subscription", COFFEE, "26px 20px 14px")
 r += text(MOSS, f'<span style="font-family:{SANS};font-size:14px;line-height:22px;color:#F4F1E9;">See what&rsquo;s on this week: <a href="{CAFE}" target="_blank" style="color:#DAF24B;text-decoration:underline;">the caf&eacute; menu</a>.</span>',
           "padding:6px 30px 44px;")
 r += band(PAPER, img(U, "6_gx_members.jpg" if MEMBERS else "6_gx.jpg",
-    "New at LIVBETTER: GX Physio and Performance. Physiotherapy, shockwave, injection therapy and more. Members only: a free Full Body MOT, included with every membership. Coming soon: the LIVBETTER Run Club, a weekly run led by GX Physio and Performance. Join the list to hear the start date.", FORM))
+    "New at LIVBETTER: GX Physio and Performance. Physiotherapy, shockwave, injection therapy and more. Members only: a free Full Body MOT, included with every membership. Coming soon: the LIVBETTER Run Club, a weekly run from the clinic. Join the list to hear the start date.", FORM))
 r += button(PAPER, "Join the Run Club list", FORM, "20px 20px 14px")
 r += text(PAPER,
     f'<span style="display:block;font-family:{BOD};font-style:italic;font-size:20px;line-height:30px;color:{INK};">' +
