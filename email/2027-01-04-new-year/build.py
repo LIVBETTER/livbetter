@@ -13,7 +13,7 @@ JC = "https://www.joinlivbetter.com/juice-club"
 TOUR = "https://momence.com/appointments/43664?boardId=143969"
 HBOT = "https://www.joinlivbetter.com/hbot-packs"
 GX = "https://www.joinlivbetter.com"
-FORM = "https://client.agdashboard.com/widget/form/Rolxxvtx4gnwNrHmkwWB"
+FORM = "https://www.joinlivbetter.com/run-club"
 INK = "#1B1F14"; BODY = "#4A4E40"
 BOD = "'Bodoni Moda',Didot,Georgia,serif"
 
