@@ -35,6 +35,7 @@ else:
         "Happy new year from LIVBETTER. New year, new you: your health matters. Feel your best, every day. Join LIVBETTER this January and take £50 off your first month of any membership.", MEM))
     r += band(MOSS, img(U, "1b_envelope.gif",
         "Use code NEWYEAR50 at sign-up for £50 off your first month of any membership.", MEM))
+    r += text(MOSS, f'<span style="font-family:{SANS};font-size:14px;line-height:22px;color:#F4F1E9;">Your code: <b style="color:#DAF24B;letter-spacing:2px;">NEWYEAR50</b></span>', "padding:18px 30px 4px;")
     r += button(MOSS, "Start your membership", MEM, "6px 20px 40px")
 r += band(PAPER, img(U, "4_forty.jpg",
     "Hyperbaric oxygen, The Forty. It builds over a course. Forty 90-minute sessions, five a week for eight weeks, at the session frequency used in published research, with check-ins at sessions 5, 10, 20 and 40. Sharper attention and processing speed: Hadanny et al., Aging, 2020. Longer telomeres, fewer senescent cells: Hachmo et al., Aging, 2020. Our clients come for all sorts of reasons: recovering after training, sleeping better, steadier energy, clearer focus, healthier-looking skin, or simply feeling their best. It's also chosen by clients preparing for and recovering after surgery. Ours is the only chamber approved by BAPS. The Forty £3,995, under £100 a session.", HBOT))

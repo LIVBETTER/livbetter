@@ -52,5 +52,5 @@ def footer(F,bg="paper",terms=None):
     u=f'<span style="display:block;font-size:12px;line-height:20px;color:{muted};">No longer want these emails? <a href="{{{{email.unsubscribe_link}}}}" target="_blank" style="color:{strong};text-decoration:underline;">Unsubscribe</a></span>'
     r+=text(c,addr+t+u,f"padding:0 30px 30px;{fs}")
     r+="".join(f'<tr><td bgcolor="{x}" height="{h}" style="background-color:{x};height:{h}px;font-size:0;line-height:0;">&nbsp;</td></tr>\n' for x,h in [(MOSS,3),(LIME,1),(MOSS,2),(LIME,1),(MOSS,2),(LIME,5)])
-    r+=text(MOSS,"&copy; 2026 LIVBETTER Limited",f"padding:22px 30px;{fs}font-size:13px;line-height:20px;color:#F4F1E9;")
+    r+=text(MOSS,"&copy; 2027 LIVBETTER Limited",f"padding:22px 30px;{fs}font-size:13px;line-height:20px;color:#F4F1E9;")
     return r
